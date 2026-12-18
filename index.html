@@ -5,105 +5,181 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Viscobox | Yatak · Baza · Başlık — Ankara Siteler</title>
     <link rel="stylesheet" href="vis.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
+    <!-- ÜST DUYURU ŞERİDİ -->
+    <div class="top-bar">
+        <span><i class="fas fa-truck-fast"></i> Ankara Siteler'den Fabrikadan Doğrudan Teslim</span>
+        <span class="top-bar-sep">•</span>
+        <span><i class="fas fa-shield-halved"></i> 2 Yıl Garanti & 24+ Yıllık Tecrübe</span>
+        <span class="top-bar-sep">•</span>
+        <span class="top-bar-highlight"><i class="fas fa-sparkles"></i> YAKINDA: Kendi Üretimimiz Baza Serisi!</span>
+    </div>
+
     <!-- NAV -->
     <nav id="navbar">
-        <a href="#home" style="display:flex; align-items:center; line-height:0;">
-            <img src="1780779545561.png" alt="Viscobox Logo" style="height: 48px; width: auto; object-fit: contain;">
+        <a href="#home" class="nav-logo">
+            <img src="1780779545561.png" alt="Viscobox Logo">
         </a>
-        <ul>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#koleksiyon">Modeller</a></li>
+            <li><a href="#kumas">Kumaşlar</a></li>
             <li><a href="#why-us-split">Neden Biz?</a></li>
             <li><a href="#location">Konum</a></li>
-            <li><a href="#contact">İletişim</a></li>
+            <li><a href="#talep">Talep</a></li>
         </ul>
-        <a href="tel:+905323445519" class="nav-call">
-            <i class="fas fa-phone"></i>
-            <span>Hemen Ara</span>
-        </a>
-        <li><a href="#talep">Talep</a></li>
+
+        <div class="nav-actions">
+            <a href="tel:+905323445519" class="nav-call">
+                <i class="fas fa-phone"></i>
+                <span>0532 344 55 19</span>
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menü">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
     </nav>
 
-   <header id="home">
-    <div class="slider">
-        <div class="slider-track">
-            <div class="slide"><div class="slide-bg" style="background-image:url('slide1.jpg')"></div><img src="slide1.jpg" alt="Viscobox Yatak 1"></div>
-            <div class="slide"><div class="slide-bg" style="background-image:url('slide2.png')"></div><img src="slide2.png" alt="Viscobox Yatak 2" style="object-position: center;"></div>            <div class="slide"><div class="slide-bg" style="background-image:url('slide3.jpg')"></div><img src="slide3.jpg" alt="Viscobox Yatak 3"></div>
-            <div class="slide"><div class="slide-bg" style="background-image:url('slide4.jpg')"></div><img src="slide4.jpg" alt="Viscobox Yatak 4"></div>
-            <div class="slide"><div class="slide-bg" style="background-image:url('slide5.jpg')"></div><img src="slide5.jpg" alt="Viscobox Yatak 5"></div>
-            <div class="slide"><div class="slide-bg" style="background-image:url('slide6.jpg')"></div><img src="slide6.jpg" alt="Viscobox Yatak 6"></div>
-            <div class="slide"><div class="slide-bg" style="background-image:url('slide7.jpg')"></div><img src="slide7.jpg" alt="Viscobox Yatak 7"></div>
-            <div class="slide"><div class="slide-bg" style="background-image:url('slide8.png')"></div><img src="slide8.png" alt="Viscobox Yatak 8"></div>
-            <div class="slide"><div class="slide-bg" style="background-image:url('slide9.jpg')"></div><img src="slide9.jpg" alt="Viscobox Yatak 8"></div>
-            <div class="slide"><div class="slide-bg" style="background-image:url('slide10.jpg')"></div><img src="slide10.jpg" alt="Viscobox Yatak 8"></div>
-            <div class="slide"><div class="slide-bg" style="background-image:url('slide11.jpg')"></div><img src="slide11.jpg" alt="Viscobox Yatak 8"></div>
+    <!-- HERO / SLIDER -->
+    <header id="home">
+        <div class="slider">
+            <div class="slider-track">
+                <div class="slide"><div class="slide-bg" style="background-image:url('slide1.jpg')"></div><img src="slide1.jpg" alt="Viscobox Luxury Yatak"></div>
+                <div class="slide"><div class="slide-bg" style="background-image:url('slide2.png')"></div><img src="slide2.png" alt="Viscobox Ortopedik Yatak"></div>
+                <div class="slide"><div class="slide-bg" style="background-image:url('slide3.jpg')"></div><img src="slide3.jpg" alt="Viscobox Baza ve Başlık"></div>
+                <div class="slide"><div class="slide-bg" style="background-image:url('slide4.jpg')"></div><img src="slide4.jpg" alt="Viscobox Kanal Dikişli Başlık"></div>
+                <div class="slide"><div class="slide-bg" style="background-image:url('slide5.jpg')"></div><img src="slide5.jpg" alt="Viscobox Bej Yatak Takımı"></div>
+                <div class="slide"><div class="slide-bg" style="background-image:url('slide6.jpg')"></div><img src="slide6.jpg" alt="Viscobox Geometrik Başlık"></div>
+                <div class="slide"><div class="slide-bg" style="background-image:url('slide7.jpg')"></div><img src="slide7.jpg" alt="Viscobox Lüks Yatak Odası"></div>
+                <div class="slide"><div class="slide-bg" style="background-image:url('slide8.png')"></div><img src="slide8.png" alt="Viscobox Modern Model"></div>
+                <div class="slide"><div class="slide-bg" style="background-image:url('slide9.jpg')"></div><img src="slide9.jpg" alt="Viscobox Peluş Kanal Başlık"></div>
+                <div class="slide"><div class="slide-bg" style="background-image:url('slide10.jpg')"></div><img src="slide10.jpg" alt="Viscobox Yeşil Başlık"></div>
+                <div class="slide"><div class="slide-bg" style="background-image:url('slide11.jpg')"></div><img src="slide11.jpg" alt="Viscobox Özel Seri"></div>
+            </div>
 
+            <div class="hero-overlay">
+                <span class="hero-badge">VISCOBOX LUXURY COLLECTION</span>
+                <h1>Uykunuzda <em>Lüks</em> ve Ortopedik Konfor</h1>
+                <p>Ankara Siteler'deki atölyemizden doğrudan evinize: Visco sünger teknolojili yataklar, şık döşemeli başlıklar ve yakında özel baza koleksiyonumuz.</p>
+                <div class="hero-btns">
+                    <a href="https://wa.me/905323445519?text=Merhaba%2C%20Viscobox%20yatak%20modelleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Hızlı Fiyat Al
+                    </a>
+                </div>
+            </div>
+
+            <button class="slider-btn prev" onclick="moveSlider(-1)" aria-label="Önceki">&#8249;</button>
+            <button class="slider-btn next" onclick="moveSlider(1)" aria-label="Sonraki">&#8250;</button>
+            <div class="slider-dots" id="sliderDots"></div>
         </div>
-        <button class="slider-btn prev" onclick="moveSlider(-1)">&#8249;</button>
-        <button class="slider-btn next" onclick="moveSlider(1)">&#8250;</button>
-        <div class="slider-dots" id="sliderDots"></div>
-    </div>
     </header>
 
-    <!-- INTRO BANNER -->
-    <div class="intro-banner">
-        <div class="intro-text">
-            <div class="stat-label" style="margin-top: 0; margin-bottom: 30px; color: rgba(255,255,255,0.7);">
-                Fiyatlar 15.01.2026 tarihine aittir.
-            </div>
-            <h2>
-                Ankara Siteler'de, <em>fabrikadan</em> doğrudan<br>
-                evinize kaliteli uyku çözümleri.
-            </h2>
+    <!-- GÜVEN ŞERİDİ / İSTATİSTİK -->
+    <section class="trust-strip">
+        <div class="trust-item">
+            <span class="trust-num">24+</span>
+            <span class="trust-lbl">Yıllık Tecrübe (Since 2002)</span>
+        </div>
+        <div class="trust-item">
+            <span class="trust-num">70.000+</span>
+            <span class="trust-lbl">Mutlu Müşteri</span>
+        </div>
+        <div class="trust-item">
+            <span class="trust-num">2 Yıl</span>
+            <span class="trust-lbl">Garanti Güvencesi</span>
+        </div>
+        <div class="trust-item">
+            <span class="trust-num">%100</span>
+            <span class="trust-lbl">Fabrikadan Doğrudan Satış</span>
+        </div>
+    </section>
+
+
+    <!-- MODELLER / KOLEKSİYON -->
+    <section id="koleksiyon" class="collection-section">
+        <div class="section-head">
+            <span class="section-label">Modellerimiz</span>
+            <h2 class="section-title">Her Zevke Uygun <em>Yatak</em> Tasarımları</h2>
         </div>
 
-        <div class="intro-cta fade-in">
-            <a href="https://wa.me/905323445519" class="btn-whatsapp btn-lg">
-                <i class="fab fa-whatsapp"></i> Fiyat ve Bilgi Al
+        <div class="collection-grid">
+            <div class="col-card">
+                <div class="col-img"><img src="slide3.jpg" alt="Kiremit Kanal Başlık"></div>
+            </div>
+            <div class="col-card">
+                <div class="col-img"><img src="slide4.jpg" alt="Antrasit Kanal Başlık"></div>
+            </div>
+            <div class="col-card">
+                <div class="col-img"><img src="slide5.jpg" alt="Krem Bej Kanal Başlık"></div>
+            </div>
+            <div class="col-card">
+                <div class="col-img"><img src="slide6.jpg" alt="Geometrik Renkli Başlık"></div>
+            </div>
+            <div class="col-card">
+                <div class="col-img"><img src="slide10.jpg" alt="Yeşil Başlık"></div>
+            </div>
+            <div class="col-card">
+                <div class="col-img"><img src="slide9.jpg" alt="Peluş Kanal Başlık"></div>
+            </div>
+            <div class="col-card">
+                <div class="col-img"><img src="slide1.jpg" alt="Yatak1"></div>
+            </div>
+            <div class="col-card">
+                <div class="col-img"><img src="slide2.png" alt="Yatak2"></div>
+            </div>
+            <div class="col-card">
+                <div class="col-img"><img src="slide7.jpg" alt="Yatak7"></div>
+            </div>
+            <div class="col-card">
+                <div class="col-img"><img src="slide8.png" alt="Yatak8"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KUMAŞ & RENK SEÇENEKLERİ -->
+    <section id="kumas" class="fabric-section">
+        <div class="fabric-image-wrap">
+            <img src="renkskalası.jpg" alt="Viscobox Dokumod Tekstil Kumaş Kataloğu">
+            <div class="fabric-badge">
+                <span>30+ Kumaş Seçeneği</span>
+                <strong>Dokumod Tekstil & Viscobox</strong>
+            </div>
+        </div>
+        <div class="fabric-content">
+            <span class="section-label">Kumaş Kataloğu</span>
+            <h2 class="section-title">Evinizin Dekoruna Uygun <em>Renk & Doku</em></h2>
+            <p>Başlık ve baza kaplamalarında kullanılan kumaşlarımızı showroom'umuzda bizzat dokunarak görebilir, odanızın rengine göre seçim yapabilirsiniz.</p>
+            <ul class="fabric-list">
+                <li><i class="fas fa-palette"></i> Kolay temizlenebilir dokular</li>
+                <li><i class="fas fa-feather"></i> Cilt dostu, alerji yapmayan nefes alan tekstil</li>
+                <li><i class="fas fa-scissors"></i> İsteğe özel ölçü ve renk kombinasyonu</li>
+            </ul>
+            <a href="https://wa.me/905323445519?text=Merhaba%2C%20kumaş%20renk%20katalo%C4%9Funuzu%20ve%20modelleri%20g%C3%B6rmek%20istiyorum." target="_blank" class="btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Kumaş Renklerini Sor
             </a>
-            <a href="tel:+905323445519" class="btn-call btn-lg">
-                <i class="fas fa-phone"></i> Hemen Ara
-            </a>
         </div>
+    </section>
 
-        <div class="intro-stats">
-            <div class="stat-item">
-                <div class="stat-number">24+</div>
-                <div class="stat-label">Since 2002</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number">187.200</div>
-                <div class="stat-label">Mutlu Müşteri</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number">2 Yıl</div>
-                <div class="stat-label">Garanti</div>
-            </div>
-        </div>
-    </div>            
-
-    <!-- NEDEN BİZ BÖLÜMÜ -->
+    <!-- NEDEN BİZ + YAKINDA BAZA ÜRETİMİ -->
     <section id="why-us-split">
         <div class="why-us-content">
             <span class="section-label">Neden Viscobox?</span>
             <h2 class="section-title">Uykunuzu ciddiye alıyoruz.</h2>
 
             <div class="feature-item fade-in">
-                <div class="feature-icon">
-                    <i class="fas fa-bed"></i>
-                </div>
+                <div class="feature-icon"><i class="fas fa-bed"></i></div>
                 <div class="feature-text">
-                    <h3>Ortopedik Tasarım</h3>
+                    <h3>Ortopedik Visco Tasarım</h3>
                     <p>Visco sünger teknolojimiz vücut ısısına ve ağırlığına göre şekil alarak omurga sağlığınızı aktif biçimde destekler.</p>
                 </div>
             </div>
 
             <div class="feature-item fade-in">
-                <div class="feature-icon">
-                    <i class="fas fa-wind"></i>
-                </div>
+                <div class="feature-icon"><i class="fas fa-wind"></i></div>
                 <div class="feature-text">
                     <h3>Nefes Alan Dokular</h3>
                     <p>Mevsime göre tercih edebileceğiniz yazlık ve kışlık kumaş seçenekleriyle dört mevsim ferah bir uyku sizi bekliyor.</p>
@@ -111,30 +187,42 @@
             </div>
 
             <div class="feature-item fade-in">
-                <div class="feature-icon">
-                    <i class="fas fa-shield-alt"></i>
-                </div>
+                <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
                 <div class="feature-text">
-                    <h3>Uzun Ömürlü Yapı</h3>
-                    <p>Sıkıştırılmış ve çökme yapmayan yüksek yoğunluklu köpük yapımızla aldığınız ilk gün konforunu yıllarca yaşarsınız.</p>
+                    <h3>Uzun Ömürlü Yapı & 2 Yıl Garanti</h3>
+                    <p>Sıkıştırılmış ve çökme yapmayan yüksek yoğunluklu köpük yapımızla ilk gün konforunu yıllarca yaşarsınız.</p>
                 </div>
             </div>
 
-            <div class="feature-item fade-in" style="padding-top: 28px;">
-                <a href="https://wa.me/905323445519" class="btn-whatsapp" style="font-size: 14px; padding: 13px 26px;">
-                    <i class="fab fa-whatsapp"></i> WhatsApp'tan Bilgi Al
+            <div class="coming-soon-box fade-in">
+                <div class="cs-icon"><i class="fas fa-box-open"></i></div>
+                <div>
+                    <span class="cs-tag">Çok Yakında</span>
+                    <h4>Kendi Üretimimiz Sandıklı Baza Serisi</h4>
+                    <p>Yatak üretimindeki 24 yıllık ustalığımızı şimdi baza üretimine taşıyoruz. İlk modellerimiz için ön bilgi alabilirsiniz.</p>
+                </div>
+            </div>
+
+            <div class="feature-item" style="padding-top: 24px; border-bottom:none;">
+                <a href="https://wa.me/905323445519" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>WhatsApp'tan Bilgi Al
                 </a>
             </div>
         </div>
 
-        <div class="why-us-image" style="background-image: url('renkskalası.jpg');"></div>
+        <div class="why-us-image" style="background-image: url('slide9.jpg');">
+            <div class="why-us-quote">
+                <span>“Fabrikadan Doğrudan Evinize”</span>
+                <strong>Ankara Siteler · Since 2002</strong>
+            </div>
+        </div>
     </section>
 
     <!-- KONUM -->
-    <section id="location" style="padding: 100px 8%; text-align: center; background: var(--cream);">
+    <section id="location" class="location-section">
         <span class="section-label">Neredeyiz?</span>
-        <h2 class="section-title fade-in">Mağazamıza Bekleriz</h2>
-        <p class="section-subtitle fade-in" style="margin: 0 auto 48px;">Önder Mah. Kopça Sok. No:14A — Siteler / Ankara</p>
+        <h2 class="section-title fade-in">Showroom'umuza Bekleriz</h2>
+        <p class="section-subtitle fade-in" style="margin: 0 auto 42px;">Önder Mah. Kopça Sok. No:14A — Siteler / Ankara</p>
         <div class="map-container fade-in">
             <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3058.264545305761!2d32.89356137649604!3d39.95783768344057!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14d34df65e4d184b%3A0x714be8d33ff6ef39!2zw5ZuZGVyLCBLb3DDp2EgU2suIE5vOjE0LCAwNjM2MCBBbHTEsW5kYcSfL0Fua2FyYQ!5e0!3m2!1str!2str!4v1781880371288!5m2!1str!2str"
@@ -146,57 +234,57 @@
     </section>
 
     <!-- İLETİŞİM FORMU -->
-<section id="talep" style="padding: 100px 8%; background: var(--cream);">
-    <div style="max-width: 680px; margin: 0 auto; text-align: center;">
-        <span class="section-label">Talep Formu</span>
-        <h2 class="section-title fade-in">Bize Ulaşın</h2>
-        <p class="section-subtitle fade-in" style="margin: 0 auto 48px;">Ürün bilgisi, fiyat teklifi veya her türlü sorunuz için formu doldurun, en kısa sürede dönelim.</p>
-    </div>
-
-    <div class="contact-form-wrap fade-in">
-        <div class="contact-form-card">
-            <div class="form-row">
-                <div class="form-group">
-                    <label for="f-name">Adınız Soyadınız *</label>
-                    <input type="text" id="f-name" placeholder="Doğan Çelik" required>
-                </div>
-                <div class="form-group">
-                    <label for="f-phone">Telefon *</label>
-                    <input type="tel" id="f-phone" placeholder="0532 000 00 00" required>
-                </div>
-            </div>
-            <div class="form-group">
-                <label for="f-email">E-posta</label>
-                <input type="email" id="f-email" placeholder="ornek@mail.com">
-            </div>
-            <div class="form-group">
-                <label for="f-msg">Mesajınız *</label>
-                <textarea id="f-msg" rows="5" placeholder="Hangi ürünle ilgileniyorsunuz? Boyut, model veya fiyat bilgisi alabilirsiniz..." required></textarea>
-            </div>
-            <button class="form-submit" onclick="sendToWhatsApp()">
-                <i class="fab fa-whatsapp"></i> WhatsApp ile Gönder
-            </button>
-            <p class="form-note">* zorunlu alan — Gönder butonuna basınca WhatsApp açılır, mesajı onaylayarak iletirsiniz.</p>
+    <section id="talep" class="contact-section">
+        <div class="contact-head">
+            <span class="section-label">Talep Formu</span>
+            <h2 class="section-title fade-in">Bize Ulaşın</h2>
+            <p class="section-subtitle fade-in">Ürün bilgisi, özel ölçü veya fiyat teklifi için formu doldurun, WhatsApp üzerinden anında iletin.</p>
         </div>
-    </div>
-</section>
+
+        <div class="contact-form-wrap fade-in">
+            <div class="contact-form-card">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="f-name">Adınız Soyadınız *</label>
+                        <input type="text" id="f-name" placeholder="Adınız Soyadınız" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="f-phone">Telefon *</label>
+                        <input type="tel" id="f-phone" placeholder="0(***) *** ** **" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="f-email">E-posta (Opsiyonel)</label>
+                    <input type="email" id="f-email" placeholder="ornek@mail.com">
+                </div>
+                <div class="form-group">
+                    <label for="f-msg">Mesajınız *</label>
+                    <textarea id="f-msg" rows="5" placeholder="Hangi ölçü / model ile ilgileniyorsunuz? (Örn: 160x200 pedli yatak)" required></textarea>
+                </div>
+                <button class="form-submit" onclick="sendToWhatsApp()">
+                    <i class="fab fa-whatsapp"></i> WhatsApp ile Gönder
+                </button>
+                <p class="form-note">* Zorunlu alan — Gönder'e bastığınızda WhatsApp açılır, mesajınızı onaylayarak iletebilirsiniz.</p>
+            </div>
+        </div>
+    </section>
 
     <!-- FOOTER -->
     <footer id="contact">
         <div class="footer-grid">
             <div class="footer-brand">
-                <img src="1780779545561.png" alt="Viscobox Logo" style="height: 52px; width: auto; object-fit: contain; margin-bottom: 16px; background: white; border-radius: 6px; padding: 6px 12px;">
-                <p>Ankara Siteler'de üretimden doğrudan satış. Ergonomik tasarım, kaliteli malzeme ve uygun fiyatla konforlu uyku için buradayız.</p>
+                <img src="1780779545561.png" alt="Viscobox Logo" class="footer-logo">
+                <p>Ankara Siteler'de üretimden doğrudan satış. Ergonomik yatak tasarımı, kaliteli tekstil ve uygun fabrika fiyatıyla konforlu uyku için buradayız.</p>
             </div>
             <div class="footer-contact">
-                <h4>İletişim</h4>
+                <h4>İletişim & Adres</h4>
                 <p><i class="fas fa-map-marker-alt"></i> Önder Mah. Kopça Sok. No:14A, Siteler / Ankara</p>
                 <p><i class="fas fa-phone"></i> <a href="tel:+905323445519">0532 344 55 19</a></p>
                 <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/905323445519">WhatsApp'tan Yazın</a></p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>© 2026 Viscobox. Tüm hakları saklıdır.</p>
+            <p>© 2026 Viscobox — Tüm hakları saklıdır.</p>
             <a href="https://wa.me/905323445519" class="btn-whatsapp" style="font-size: 13px; padding: 10px 20px;">
                 <i class="fab fa-whatsapp"></i> Hemen İletişime Geç
             </a>
@@ -204,13 +292,24 @@
     </footer>
 
     <script>
-        // Nav scroll efekti (Sadece menü karartması kaldı, boşluk hesaplaması silindi)
+        // Navbar scroll & mobil menü
         const nav = document.getElementById('navbar');
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navLinks = document.getElementById('navLinks');
 
         window.addEventListener('scroll', () => {
             nav.classList.toggle('scrolled', window.scrollY > 60);
         });
 
+        mobileToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => navLinks.classList.remove('open'));
+        });
+
+        // Fade-in observer
         const observer = new IntersectionObserver((entries) => {
             entries.forEach((entry, i) => {
                 if (entry.isIntersecting) {
@@ -221,63 +320,68 @@
         }, { threshold: 0.12 });
 
         document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-        function sendToWhatsApp() {
-        const name  = document.getElementById('f-name').value.trim();
-        const phone = document.getElementById('f-phone').value.trim();
-        const email = document.getElementById('f-email').value.trim();
-        const msg   = document.getElementById('f-msg').value.trim();
 
-        if (!name || !phone || !msg) {
-            alert('Lütfen ad, telefon ve mesaj alanlarını doldurun.');
-            return;
+        // WhatsApp form
+        function sendToWhatsApp() {
+            const name  = document.getElementById('f-name').value.trim();
+            const phone = document.getElementById('f-phone').value.trim();
+            const email = document.getElementById('f-email').value.trim();
+            const msg   = document.getElementById('f-msg').value.trim();
+
+            if (!name || !phone || !msg) {
+                alert('Lütfen ad, telefon ve mesaj alanlarını doldurun.');
+                return;
+            }
+
+            const text = `🛏️ *Viscobox Talep Formu*\n\n👤 *Ad Soyad:* ${name}\n📞 *Telefon:* ${phone}${email ? '\n📧 *E-posta:* ' + email : ''}\n\n💬 *Mesaj:*\n${msg}`;
+            window.open('https://wa.me/905323445519?text=' + encodeURIComponent(text), '_blank');
         }
 
-        const text = `🛏️ *Viscobox Talep Formu*\n\n👤 *Ad Soyad:* ${name}\n📞 *Telefon:* ${phone}${email ? '\n📧 *E-posta:* ' + email : ''}\n\n💬 *Mesaj:*\n${msg}`;
-        window.open('https://wa.me/905323445519?text=' + encodeURIComponent(text), '_blank');
-    }
-    // Slider
-const track = document.querySelector('.slider-track');
-const slides = document.querySelectorAll('.slide');
-const dotsContainer = document.getElementById('sliderDots');
-let current = 0;
-let autoTimer;
+        // Slider
+        const track = document.querySelector('.slider-track');
+        const slides = document.querySelectorAll('.slide');
+        const dotsContainer = document.getElementById('sliderDots');
+        let current = 0;
+        let autoTimer;
 
-slides.forEach((_, i) => {
-    const dot = document.createElement('button');
-    dot.className = 'slider-dot' + (i === 0 ? ' active' : '');
-    dot.setAttribute('aria-label', `Slayt ${i + 1}`);
-    dot.onclick = () => goTo(i);
-    dotsContainer.appendChild(dot);
-});
+        slides.forEach((_, i) => {
+            const dot = document.createElement('button');
+            dot.className = 'slider-dot' + (i === 0 ? ' active' : '');
+            dot.setAttribute('aria-label', `Slayt ${i + 1}`);
+            dot.onclick = () => { goTo(i); resetAuto(); };
+            dotsContainer.appendChild(dot);
+        });
 
-function goTo(index) {
-    current = (index + slides.length) % slides.length;
-    track.style.transform = `translateX(-${current * 100}%)`;
-    document.querySelectorAll('.slider-dot').forEach((d, i) =>
-        d.classList.toggle('active', i === current));
-}
+        function goTo(index) {
+            current = (index + slides.length) % slides.length;
+            track.style.transform = `translateX(-${current * 100}%)`;
+            document.querySelectorAll('.slider-dot').forEach((d, i) =>
+                d.classList.toggle('active', i === current)
+            );
+        }
 
-function moveSlider(dir) {
-    goTo(current + dir);
-    resetAuto();
-}
+        function moveSlider(dir) {
+            goTo(current + dir);
+            resetAuto();
+        }
 
-function resetAuto() {
-    clearInterval(autoTimer);
-    autoTimer = setInterval(() => goTo(current + 1), 4000);
-}
+        function resetAuto() {
+            clearInterval(autoTimer);
+            autoTimer = setInterval(() => goTo(current + 1), 4500);
+        }
 
-resetAuto();
+        resetAuto();
 
-// Touch/swipe desteği
-let touchStartX = 0;
-document.querySelector('.slider').addEventListener('touchstart', e => {
-    touchStartX = e.touches[0].clientX;
-}, { passive: true });
-document.querySelector('.slider').addEventListener('touchend', e => {
-    const diff = touchStartX - e.changedTouches[0].clientX;
-    if (Math.abs(diff) > 50) moveSlider(diff > 0 ? 1 : -1);
-});
+        // Dokunmatik kaydırma
+        let touchStartX = 0;
+        const sliderEl = document.querySelector('.slider');
+        sliderEl.addEventListener('touchstart', e => {
+            touchStartX = e.touches[0].clientX;
+        }, { passive: true });
+        sliderEl.addEventListener('touchend', e => {
+            const diff = touchStartX - e.changedTouches[0].clientX;
+            if (Math.abs(diff) > 50) moveSlider(diff > 0 ? 1 : -1);
+        });
     </script>
 
 </body>
